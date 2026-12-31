@@ -75,10 +75,10 @@ function genreHandler() {
         return '';
     }
     const genres = store.genres;
-    return `<genre_switch state=enabled>
+    return `<genre>
 - Genre of the role-play: From now on, apply the following genres to all messages, regardless of anything that came before this point.
 - Genres to be applied: ${genres}
-</genre_switch>`;
+</genre>`;
 }
 
 /**
